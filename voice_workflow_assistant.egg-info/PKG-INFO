@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: voice-workflow-assistant
+Version: 0.1.0
+Summary: A local-first Windows voice assistant with optional n8n workflows
+Requires-Python: >=3.10
+Requires-Dist: requests<3,>=2.31
+Requires-Dist: python-dotenv<2,>=1.0
+Requires-Dist: numpy<3,>=1.26
+Requires-Dist: sounddevice<1,>=0.4.6
+Requires-Dist: openwakeword<1,>=0.6
+Requires-Dist: faster-whisper<2,>=1.0
+Requires-Dist: pyttsx3<3,>=2.90
+Requires-Dist: ddgs<10,>=9
+Requires-Dist: pywinauto<0.7,>=0.6.9
+Requires-Dist: mss<11,>=9
+Requires-Dist: Pillow<13,>=10
+Requires-Dist: pyautogui<1,>=0.9.54

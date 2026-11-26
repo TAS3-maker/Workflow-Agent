@@ -1,0 +1,12 @@
+requests<3,>=2.31
+python-dotenv<2,>=1.0
+numpy<3,>=1.26
+sounddevice<1,>=0.4.6
+openwakeword<1,>=0.6
+faster-whisper<2,>=1.0
+pyttsx3<3,>=2.90
+ddgs<10,>=9
+pywinauto<0.7,>=0.6.9
+mss<11,>=9
+Pillow<13,>=10
+pyautogui<1,>=0.9.54

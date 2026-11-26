@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+assistant/__init__.py
+assistant/actions.py
+assistant/computer.py
+assistant/config.py
+assistant/intent.py
+assistant/service.py
+assistant/voice.py
+voice_workflow_assistant.egg-info/PKG-INFO
+voice_workflow_assistant.egg-info/SOURCES.txt
+voice_workflow_assistant.egg-info/dependency_links.txt
+voice_workflow_assistant.egg-info/requires.txt
+voice_workflow_assistant.egg-info/top_level.txt
